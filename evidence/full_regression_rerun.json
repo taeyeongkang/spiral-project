@@ -1,0 +1,117 @@
+{
+  "expected_suites": 13,
+  "expected_tests": 192,
+  "suites": [
+    {
+      "script": "test_qualify.py",
+      "expected": 3,
+      "passed": 3,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_analysis.py",
+      "expected": 3,
+      "passed": 3,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_classification.py",
+      "expected": 6,
+      "passed": 6,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_selection.py",
+      "expected": 8,
+      "passed": 8,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_narrative.py",
+      "expected": 11,
+      "passed": 11,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_report.py",
+      "expected": 12,
+      "passed": 12,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_dashboard_metrics.py",
+      "expected": 14,
+      "passed": 14,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_dashboard_view.py",
+      "expected": 10,
+      "passed": 10,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "holdout_check.py",
+      "expected": 4,
+      "passed": 4,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_llm_briefing.py",
+      "expected": 42,
+      "passed": 0,
+      "status": "FAIL",
+      "returncode": 1,
+      "error": "종료 코드 1; 로그 확인"
+    },
+    {
+      "script": "test_compare_briefing.py",
+      "expected": 45,
+      "passed": 0,
+      "status": "FAIL",
+      "returncode": 1,
+      "error": "종료 코드 1; 로그 확인"
+    },
+    {
+      "script": "test_final_audit.py",
+      "expected": 13,
+      "passed": 0,
+      "status": "FAIL",
+      "returncode": 1,
+      "error": "종료 코드 1; 로그 확인"
+    },
+    {
+      "script": "test_final_integration.py",
+      "expected": 21,
+      "passed": 0,
+      "status": "FAIL",
+      "returncode": 1,
+      "error": "종료 코드 1; 로그 확인"
+    }
+  ],
+  "original_preserved": true,
+  "workspace_preserved": true,
+  "passed_tests": 71,
+  "passed_suites": 9,
+  "status": "FAIL",
+  "historical_only": {
+    "rag_index": 11,
+    "retriever": 12,
+    "live_llm": 5
+  },
+  "limitations": [
+    "Frozen 2025 release only; no new API or index tests scheduled.",
+    "Not a network sandbox or independent semantic/visual audit.",
+    "Failed suites receive no certified passes in the combined count."
+  ],
+  "failure_context": "Four suites import rag_retriever -> chromadb, which was unavailable; installation attempt failed. Not a demonstrated failure of test logic."
+}

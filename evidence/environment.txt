@@ -1,0 +1,7 @@
+Python 3.13.5 / Linux
+pandas: 2.2.3
+numpy: 2.3.5
+openai: distribution metadata unavailable
+chromadb: distribution metadata unavailable
+pypdf: 5.9.0
+ChromaDB import failed in full regression; no fresh dependency installation validated.

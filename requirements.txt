@@ -1,0 +1,6 @@
+# Full local reproduction: install in a separate Python environment.
+# Candidate dependencies identified by imports; complete clean-environment installation NOT verified.
+pandas
+openai
+chromadb
+pypdf

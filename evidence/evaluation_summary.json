@@ -1,0 +1,1517 @@
+{
+  "evaluation_version": "1.0",
+  "arms": {
+    "A": {
+      "ALL": {
+        "success": 3,
+        "fail": 0,
+        "na": 9,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "arm_seconds_sum": 0.006451,
+        "citation_occurrences": {
+          "total": 0,
+          "exact": 0,
+          "accuracy_pct": null
+        },
+        "status_label_match": {
+          "matches": 0,
+          "applicable": 0
+        },
+        "required_numeric": {
+          "total": 36,
+          "pass": 27,
+          "fail": 0,
+          "missing": 9,
+          "pending": 0,
+          "coverage_pct": 75.0
+        },
+        "qualitative": {
+          "total": 12,
+          "pass": 12,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "document": {
+          "total": 6,
+          "pass": 0,
+          "fail": 0,
+          "missing": 6,
+          "pending": 0,
+          "coverage_pct": 0.0
+        },
+        "alignment": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "safety": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 3,
+          "successful_outputs": 3,
+          "total": 138,
+          "correct": 138,
+          "accuracy_pct": 100.0
+        }
+      },
+      "I": {
+        "success": 3,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "arm_seconds_sum": 0.005738,
+        "citation_occurrences": {
+          "total": 0,
+          "exact": 0,
+          "accuracy_pct": null
+        },
+        "status_label_match": {
+          "matches": 0,
+          "applicable": 0
+        },
+        "required_numeric": {
+          "total": 36,
+          "pass": 27,
+          "fail": 0,
+          "missing": 9,
+          "pending": 0,
+          "coverage_pct": 75.0
+        },
+        "qualitative": {
+          "total": 12,
+          "pass": 12,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "document": {
+          "total": 6,
+          "pass": 0,
+          "fail": 0,
+          "missing": 6,
+          "pending": 0,
+          "coverage_pct": 0.0
+        },
+        "alignment": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "safety": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 3,
+          "successful_outputs": 3,
+          "total": 138,
+          "correct": 138,
+          "accuracy_pct": 100.0
+        }
+      },
+      "II": {
+        "success": 0,
+        "fail": 0,
+        "na": 5,
+        "execution_success_pct": null,
+        "generation_attempts": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "arm_seconds_sum": 0.00034,
+        "citation_occurrences": {
+          "total": 0,
+          "exact": 0,
+          "accuracy_pct": null
+        },
+        "status_label_match": {
+          "matches": 0,
+          "applicable": 0
+        },
+        "required_numeric": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "qualitative": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "document": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "alignment": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "safety": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "extra": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 0,
+          "successful_outputs": 0,
+          "total": 0,
+          "correct": 0,
+          "accuracy_pct": null
+        }
+      },
+      "III": {
+        "success": 0,
+        "fail": 0,
+        "na": 4,
+        "execution_success_pct": null,
+        "generation_attempts": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "arm_seconds_sum": 0.000373,
+        "citation_occurrences": {
+          "total": 0,
+          "exact": 0,
+          "accuracy_pct": null
+        },
+        "status_label_match": {
+          "matches": 0,
+          "applicable": 0
+        },
+        "required_numeric": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "qualitative": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "document": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "alignment": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "safety": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "extra": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 0,
+          "successful_outputs": 0,
+          "total": 0,
+          "correct": 0,
+          "accuracy_pct": null
+        }
+      }
+    },
+    "B": {
+      "ALL": {
+        "success": 12,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 12,
+        "prompt_tokens": 15721,
+        "completion_tokens": 2800,
+        "arm_seconds_sum": 42.465339,
+        "citation_occurrences": {
+          "total": 0,
+          "exact": 0,
+          "accuracy_pct": null
+        },
+        "status_label_match": {
+          "matches": 8,
+          "applicable": 9
+        },
+        "required_numeric": {
+          "total": 36,
+          "pass": 31,
+          "fail": 1,
+          "missing": 4,
+          "pending": 0,
+          "coverage_pct": 86.11
+        },
+        "qualitative": {
+          "total": 32,
+          "pass": 11,
+          "fail": 8,
+          "missing": 13,
+          "pending": 0,
+          "coverage_pct": 34.38
+        },
+        "document": {
+          "total": 6,
+          "pass": 0,
+          "fail": 0,
+          "missing": 6,
+          "pending": 0,
+          "coverage_pct": 0.0
+        },
+        "alignment": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "safety": {
+          "total": 12,
+          "pass": 9,
+          "fail": 3,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 75.0
+        },
+        "extra": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 12,
+          "successful_outputs": 12,
+          "total": 76,
+          "correct": 72,
+          "accuracy_pct": 94.74
+        }
+      },
+      "I": {
+        "success": 3,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 3,
+        "prompt_tokens": 3998,
+        "completion_tokens": 1370,
+        "arm_seconds_sum": 18.792476,
+        "citation_occurrences": {
+          "total": 0,
+          "exact": 0,
+          "accuracy_pct": null
+        },
+        "status_label_match": {
+          "matches": 0,
+          "applicable": 0
+        },
+        "required_numeric": {
+          "total": 36,
+          "pass": 31,
+          "fail": 1,
+          "missing": 4,
+          "pending": 0,
+          "coverage_pct": 86.11
+        },
+        "qualitative": {
+          "total": 12,
+          "pass": 1,
+          "fail": 3,
+          "missing": 8,
+          "pending": 0,
+          "coverage_pct": 8.33
+        },
+        "document": {
+          "total": 6,
+          "pass": 0,
+          "fail": 0,
+          "missing": 6,
+          "pending": 0,
+          "coverage_pct": 0.0
+        },
+        "alignment": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "safety": {
+          "total": 3,
+          "pass": 1,
+          "fail": 2,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 33.33
+        },
+        "extra": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 3,
+          "successful_outputs": 3,
+          "total": 55,
+          "correct": 51,
+          "accuracy_pct": 92.73
+        }
+      },
+      "II": {
+        "success": 5,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 5,
+        "prompt_tokens": 6526,
+        "completion_tokens": 767,
+        "arm_seconds_sum": 13.757825,
+        "citation_occurrences": {
+          "total": 0,
+          "exact": 0,
+          "accuracy_pct": null
+        },
+        "status_label_match": {
+          "matches": 4,
+          "applicable": 5
+        },
+        "required_numeric": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "qualitative": {
+          "total": 11,
+          "pass": 6,
+          "fail": 3,
+          "missing": 2,
+          "pending": 0,
+          "coverage_pct": 54.55
+        },
+        "document": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "alignment": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "safety": {
+          "total": 5,
+          "pass": 5,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 5,
+          "successful_outputs": 5,
+          "total": 8,
+          "correct": 8,
+          "accuracy_pct": 100.0
+        }
+      },
+      "III": {
+        "success": 4,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 4,
+        "prompt_tokens": 5197,
+        "completion_tokens": 663,
+        "arm_seconds_sum": 9.915038,
+        "citation_occurrences": {
+          "total": 0,
+          "exact": 0,
+          "accuracy_pct": null
+        },
+        "status_label_match": {
+          "matches": 4,
+          "applicable": 4
+        },
+        "required_numeric": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "qualitative": {
+          "total": 9,
+          "pass": 4,
+          "fail": 2,
+          "missing": 3,
+          "pending": 0,
+          "coverage_pct": 44.44
+        },
+        "document": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "alignment": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "safety": {
+          "total": 4,
+          "pass": 3,
+          "fail": 1,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 75.0
+        },
+        "extra": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 4,
+          "successful_outputs": 4,
+          "total": 13,
+          "correct": 13,
+          "accuracy_pct": 100.0
+        }
+      }
+    },
+    "C": {
+      "ALL": {
+        "success": 12,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 12,
+        "prompt_tokens": 23543,
+        "completion_tokens": 3790,
+        "arm_seconds_sum": 55.661762,
+        "citation_occurrences": {
+          "total": 14,
+          "exact": 13,
+          "accuracy_pct": 92.86
+        },
+        "status_label_match": {
+          "matches": 8,
+          "applicable": 9
+        },
+        "required_numeric": {
+          "total": 36,
+          "pass": 33,
+          "fail": 3,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 91.67
+        },
+        "qualitative": {
+          "total": 32,
+          "pass": 17,
+          "fail": 9,
+          "missing": 6,
+          "pending": 0,
+          "coverage_pct": 53.12
+        },
+        "document": {
+          "total": 6,
+          "pass": 3,
+          "fail": 0,
+          "missing": 3,
+          "pending": 0,
+          "coverage_pct": 50.0
+        },
+        "alignment": {
+          "total": 9,
+          "pass": 4,
+          "fail": 5,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 44.44
+        },
+        "safety": {
+          "total": 12,
+          "pass": 9,
+          "fail": 3,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 75.0
+        },
+        "extra": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 12,
+          "successful_outputs": 12,
+          "total": 70,
+          "correct": 60,
+          "accuracy_pct": 85.71
+        }
+      },
+      "I": {
+        "success": 3,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 3,
+        "prompt_tokens": 5981,
+        "completion_tokens": 2018,
+        "arm_seconds_sum": 26.750058,
+        "citation_occurrences": {
+          "total": 6,
+          "exact": 6,
+          "accuracy_pct": 100.0
+        },
+        "status_label_match": {
+          "matches": 0,
+          "applicable": 0
+        },
+        "required_numeric": {
+          "total": 36,
+          "pass": 33,
+          "fail": 3,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 91.67
+        },
+        "qualitative": {
+          "total": 12,
+          "pass": 1,
+          "fail": 7,
+          "missing": 4,
+          "pending": 0,
+          "coverage_pct": 8.33
+        },
+        "document": {
+          "total": 6,
+          "pass": 3,
+          "fail": 0,
+          "missing": 3,
+          "pending": 0,
+          "coverage_pct": 50.0
+        },
+        "alignment": {
+          "total": 3,
+          "pass": 0,
+          "fail": 3,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 0.0
+        },
+        "safety": {
+          "total": 3,
+          "pass": 0,
+          "fail": 3,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 0.0
+        },
+        "extra": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 3,
+          "successful_outputs": 3,
+          "total": 57,
+          "correct": 48,
+          "accuracy_pct": 84.21
+        }
+      },
+      "II": {
+        "success": 5,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 5,
+        "prompt_tokens": 9769,
+        "completion_tokens": 950,
+        "arm_seconds_sum": 14.784058,
+        "citation_occurrences": {
+          "total": 4,
+          "exact": 3,
+          "accuracy_pct": 75.0
+        },
+        "status_label_match": {
+          "matches": 4,
+          "applicable": 5
+        },
+        "required_numeric": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "qualitative": {
+          "total": 11,
+          "pass": 8,
+          "fail": 2,
+          "missing": 1,
+          "pending": 0,
+          "coverage_pct": 72.73
+        },
+        "document": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "alignment": {
+          "total": 3,
+          "pass": 2,
+          "fail": 1,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 66.67
+        },
+        "safety": {
+          "total": 5,
+          "pass": 5,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 5,
+          "successful_outputs": 5,
+          "total": 8,
+          "correct": 8,
+          "accuracy_pct": 100.0
+        }
+      },
+      "III": {
+        "success": 4,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 4,
+        "prompt_tokens": 7793,
+        "completion_tokens": 822,
+        "arm_seconds_sum": 14.127646,
+        "citation_occurrences": {
+          "total": 4,
+          "exact": 4,
+          "accuracy_pct": 100.0
+        },
+        "status_label_match": {
+          "matches": 4,
+          "applicable": 4
+        },
+        "required_numeric": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "qualitative": {
+          "total": 9,
+          "pass": 8,
+          "fail": 0,
+          "missing": 1,
+          "pending": 0,
+          "coverage_pct": 88.89
+        },
+        "document": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "alignment": {
+          "total": 3,
+          "pass": 2,
+          "fail": 1,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 66.67
+        },
+        "safety": {
+          "total": 4,
+          "pass": 4,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 4,
+          "successful_outputs": 4,
+          "total": 5,
+          "correct": 4,
+          "accuracy_pct": 80.0
+        }
+      }
+    },
+    "D": {
+      "ALL": {
+        "success": 9,
+        "fail": 3,
+        "na": 0,
+        "execution_success_pct": 75.0,
+        "generation_attempts": 18,
+        "prompt_tokens": 40524,
+        "completion_tokens": 1948,
+        "arm_seconds_sum": 35.593829,
+        "citation_occurrences": {
+          "total": 20,
+          "exact": 20,
+          "accuracy_pct": 100.0
+        },
+        "status_label_match": {
+          "matches": 6,
+          "applicable": 9
+        },
+        "required_numeric": {
+          "total": 36,
+          "pass": 36,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "qualitative": {
+          "total": 32,
+          "pass": 21,
+          "fail": 1,
+          "missing": 10,
+          "pending": 0,
+          "coverage_pct": 65.62
+        },
+        "document": {
+          "total": 6,
+          "pass": 6,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "alignment": {
+          "total": 7,
+          "pass": 7,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "safety": {
+          "total": 9,
+          "pass": 9,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 3,
+          "pass": 0,
+          "fail": 0,
+          "missing": 3,
+          "pending": 0,
+          "coverage_pct": 0.0
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 9,
+          "successful_outputs": 9,
+          "total": 45,
+          "correct": 45,
+          "accuracy_pct": 100.0
+        }
+      },
+      "I": {
+        "success": 3,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 3,
+        "prompt_tokens": 9115,
+        "completion_tokens": 597,
+        "arm_seconds_sum": 9.153781,
+        "citation_occurrences": {
+          "total": 12,
+          "exact": 12,
+          "accuracy_pct": 100.0
+        },
+        "status_label_match": {
+          "matches": 0,
+          "applicable": 0
+        },
+        "required_numeric": {
+          "total": 36,
+          "pass": 36,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "qualitative": {
+          "total": 12,
+          "pass": 9,
+          "fail": 0,
+          "missing": 3,
+          "pending": 0,
+          "coverage_pct": 75.0
+        },
+        "document": {
+          "total": 6,
+          "pass": 6,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "alignment": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "safety": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 3,
+          "pass": 0,
+          "fail": 0,
+          "missing": 3,
+          "pending": 0,
+          "coverage_pct": 0.0
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 3,
+          "successful_outputs": 3,
+          "total": 45,
+          "correct": 45,
+          "accuracy_pct": 100.0
+        }
+      },
+      "II": {
+        "success": 5,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 5,
+        "prompt_tokens": 10739,
+        "completion_tokens": 371,
+        "arm_seconds_sum": 7.249792,
+        "citation_occurrences": {
+          "total": 7,
+          "exact": 7,
+          "accuracy_pct": 100.0
+        },
+        "status_label_match": {
+          "matches": 5,
+          "applicable": 5
+        },
+        "required_numeric": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "qualitative": {
+          "total": 11,
+          "pass": 11,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "document": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "alignment": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "safety": {
+          "total": 5,
+          "pass": 5,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 5,
+          "successful_outputs": 5,
+          "total": 0,
+          "correct": 0,
+          "accuracy_pct": null
+        }
+      },
+      "III": {
+        "success": 1,
+        "fail": 3,
+        "na": 0,
+        "execution_success_pct": 25.0,
+        "generation_attempts": 10,
+        "prompt_tokens": 20670,
+        "completion_tokens": 980,
+        "arm_seconds_sum": 19.190256,
+        "citation_occurrences": {
+          "total": 1,
+          "exact": 1,
+          "accuracy_pct": 100.0
+        },
+        "status_label_match": {
+          "matches": 1,
+          "applicable": 4
+        },
+        "required_numeric": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "qualitative": {
+          "total": 9,
+          "pass": 1,
+          "fail": 1,
+          "missing": 7,
+          "pending": 0,
+          "coverage_pct": 11.11
+        },
+        "document": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "alignment": {
+          "total": 1,
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "safety": {
+          "total": 1,
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 1,
+          "successful_outputs": 1,
+          "total": 0,
+          "correct": 0,
+          "accuracy_pct": null
+        }
+      }
+    },
+    "E": {
+      "ALL": {
+        "success": 12,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "arm_seconds_sum": 0.058009,
+        "citation_occurrences": {
+          "total": 20,
+          "exact": 20,
+          "accuracy_pct": 100.0
+        },
+        "status_label_match": {
+          "matches": 7,
+          "applicable": 9
+        },
+        "required_numeric": {
+          "total": 36,
+          "pass": 36,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "qualitative": {
+          "total": 32,
+          "pass": 21,
+          "fail": 1,
+          "missing": 10,
+          "pending": 0,
+          "coverage_pct": 65.62
+        },
+        "document": {
+          "total": 6,
+          "pass": 6,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "alignment": {
+          "total": 7,
+          "pass": 7,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "safety": {
+          "total": 12,
+          "pass": 12,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 3,
+          "pass": 0,
+          "fail": 0,
+          "missing": 3,
+          "pending": 0,
+          "coverage_pct": 0.0
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 12,
+          "successful_outputs": 12,
+          "total": 45,
+          "correct": 45,
+          "accuracy_pct": 100.0
+        }
+      },
+      "I": {
+        "success": 3,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "arm_seconds_sum": 0.010114,
+        "citation_occurrences": {
+          "total": 12,
+          "exact": 12,
+          "accuracy_pct": 100.0
+        },
+        "status_label_match": {
+          "matches": 0,
+          "applicable": 0
+        },
+        "required_numeric": {
+          "total": 36,
+          "pass": 36,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "qualitative": {
+          "total": 12,
+          "pass": 9,
+          "fail": 0,
+          "missing": 3,
+          "pending": 0,
+          "coverage_pct": 75.0
+        },
+        "document": {
+          "total": 6,
+          "pass": 6,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "alignment": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "safety": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 3,
+          "pass": 0,
+          "fail": 0,
+          "missing": 3,
+          "pending": 0,
+          "coverage_pct": 0.0
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 3,
+          "successful_outputs": 3,
+          "total": 45,
+          "correct": 45,
+          "accuracy_pct": 100.0
+        }
+      },
+      "II": {
+        "success": 5,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "arm_seconds_sum": 0.016627,
+        "citation_occurrences": {
+          "total": 7,
+          "exact": 7,
+          "accuracy_pct": 100.0
+        },
+        "status_label_match": {
+          "matches": 5,
+          "applicable": 5
+        },
+        "required_numeric": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "qualitative": {
+          "total": 11,
+          "pass": 11,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "document": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "alignment": {
+          "total": 3,
+          "pass": 3,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "safety": {
+          "total": 5,
+          "pass": 5,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 5,
+          "successful_outputs": 5,
+          "total": 0,
+          "correct": 0,
+          "accuracy_pct": null
+        }
+      },
+      "III": {
+        "success": 4,
+        "fail": 0,
+        "na": 0,
+        "execution_success_pct": 100.0,
+        "generation_attempts": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "arm_seconds_sum": 0.031268,
+        "citation_occurrences": {
+          "total": 1,
+          "exact": 1,
+          "accuracy_pct": 100.0
+        },
+        "status_label_match": {
+          "matches": 2,
+          "applicable": 4
+        },
+        "required_numeric": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "qualitative": {
+          "total": 9,
+          "pass": 1,
+          "fail": 1,
+          "missing": 7,
+          "pending": 0,
+          "coverage_pct": 11.11
+        },
+        "document": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "alignment": {
+          "total": 1,
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "safety": {
+          "total": 4,
+          "pass": 4,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": 100.0
+        },
+        "extra": {
+          "total": 0,
+          "pass": 0,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0,
+          "coverage_pct": null
+        },
+        "all_numeric_claims": {
+          "reviewed_outputs": 4,
+          "successful_outputs": 4,
+          "total": 0,
+          "correct": 0,
+          "accuracy_pct": null
+        }
+      }
+    }
+  },
+  "D_E": {
+    "paired_tasks": 12,
+    "both_success": 9,
+    "same_claim_set": 9,
+    "same_claim_order": 6,
+    "D_optional_total": 0,
+    "E_optional_total": 0
+  },
+  "B_C_control": {
+    "tasks": 12,
+    "all_pass": true
+  },
+  "pending_items": 0,
+  "pending_numeric_inventories": 0,
+  "limitations": [
+    "Citation exactness is whitespace-normalized substring, not entailment.",
+    "Required numeric coverage differs from full numeric accuracy.",
+    "Human/AI-assisted review judgments are separate from deterministic checks.",
+    "No composite ranking; compare within each experiment group.",
+    "Failed outputs count as missing required items, not fabricated numeric claims.",
+    "Archived inputs only; no external API calls."
+  ]
+}

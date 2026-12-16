@@ -1,0 +1,197 @@
+{
+  "industry_code": "CS100001",
+  "sha256": "afe3c49336e4c64e3e4066db1bb61034ab7c238916ff473a37d7667fbb4e1d68",
+  "summary": {
+    "industry_code": "CS100001",
+    "industry_name_source": "한식음식점",
+    "year": 2025,
+    "total_areas": 1575,
+    "complete_areas": 1571,
+    "pending_areas": 4,
+    "stores_Q1": 50639,
+    "stores_Q4": 50558,
+    "stores_delta_Q4_Q1": -81,
+    "stores_change_pct": -0.16,
+    "openings_Q2_Q4": 5645,
+    "closings_Q2_Q4": 5668,
+    "population_rule": "Q1~Q4 자료가 모두 있는 같은 상권 집합",
+    "activity_period": "Q2~Q4"
+  },
+  "quarters": [
+    {
+      "quarter": "Q1",
+      "stores": 50639,
+      "openings": 1632,
+      "closings": 1850
+    },
+    {
+      "quarter": "Q2",
+      "stores": 50565,
+      "openings": 1906,
+      "closings": 1955
+    },
+    {
+      "quarter": "Q3",
+      "stores": 50575,
+      "openings": 1890,
+      "closings": 1860
+    },
+    {
+      "quarter": "Q4",
+      "stores": 50558,
+      "openings": 1849,
+      "closings": 1853
+    }
+  ],
+  "changes": [
+    {
+      "change_type": "증가",
+      "count": 489,
+      "pct": 31.13
+    },
+    {
+      "change_type": "감소",
+      "count": 551,
+      "pct": 35.07
+    },
+    {
+      "change_type": "동일",
+      "count": 531,
+      "pct": 33.8
+    }
+  ],
+  "types": [
+    {
+      "combined_type": "증가 × 개·폐업 모두",
+      "count": 349,
+      "pct": 22.22
+    },
+    {
+      "combined_type": "증가 × 개업만",
+      "count": 140,
+      "pct": 8.91
+    },
+    {
+      "combined_type": "증가 × 폐업만",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "combined_type": "증가 × 활동 없음",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "combined_type": "감소 × 개·폐업 모두",
+      "count": 376,
+      "pct": 23.93
+    },
+    {
+      "combined_type": "감소 × 개업만",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "combined_type": "감소 × 폐업만",
+      "count": 172,
+      "pct": 10.95
+    },
+    {
+      "combined_type": "감소 × 활동 없음",
+      "count": 3,
+      "pct": 0.19
+    },
+    {
+      "combined_type": "동일 × 개·폐업 모두",
+      "count": 233,
+      "pct": 14.83
+    },
+    {
+      "combined_type": "동일 × 개업만",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "combined_type": "동일 × 폐업만",
+      "count": 1,
+      "pct": 0.06
+    },
+    {
+      "combined_type": "동일 × 활동 없음",
+      "count": 297,
+      "pct": 18.91
+    }
+  ],
+  "cases": [
+    {
+      "code": "3120149",
+      "name": "여의도역(여의도)",
+      "category": "발달상권",
+      "selection_type": "최대 증가",
+      "values": [
+        472,
+        477,
+        486,
+        493
+      ],
+      "opening": 53,
+      "closing": 32
+    },
+    {
+      "code": "3120197",
+      "name": "역삼역",
+      "category": "발달상권",
+      "selection_type": "최대 감소",
+      "values": [
+        409,
+        396,
+        393,
+        389
+      ],
+      "opening": 51,
+      "closing": 68
+    },
+    {
+      "code": "3120243",
+      "name": "천호역",
+      "category": "발달상권",
+      "selection_type": "동일·활동 존재",
+      "values": [
+        131,
+        134,
+        136,
+        131
+      ],
+      "opening": 22,
+      "closing": 21
+    },
+    {
+      "code": "3130052",
+      "name": "서울중앙시장(신중앙시장)",
+      "category": "전통시장",
+      "selection_type": "동일·중간 변동",
+      "values": [
+        93,
+        95,
+        98,
+        93
+      ],
+      "opening": 10,
+      "closing": 10
+    },
+    {
+      "code": "3110273",
+      "name": "장스여성병원",
+      "category": "골목상권",
+      "selection_type": "4분기 유지·무활동",
+      "values": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "opening": 0,
+      "closing": 0
+    }
+  ]
+}

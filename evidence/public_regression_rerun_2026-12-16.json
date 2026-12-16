@@ -1,0 +1,73 @@
+{
+  "suites": [
+    {
+      "script": "test_qualify.py",
+      "expected": 3,
+      "passed": 3,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_analysis.py",
+      "expected": 3,
+      "passed": 3,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_classification.py",
+      "expected": 6,
+      "passed": 6,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_selection.py",
+      "expected": 8,
+      "passed": 8,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_narrative.py",
+      "expected": 11,
+      "passed": 11,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_report.py",
+      "expected": 12,
+      "passed": 12,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_dashboard_metrics.py",
+      "expected": 14,
+      "passed": 14,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_dashboard_view.py",
+      "expected": 10,
+      "passed": 10,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "holdout_check.py",
+      "expected": 4,
+      "passed": 4,
+      "status": "PASS",
+      "returncode": 0
+    }
+  ],
+  "passed_tests": 71,
+  "expected_tests": 71,
+  "workspace_preserved": true,
+  "original_preserved": true,
+  "scope": "Public data/BI and holdout; no fresh AI calls or replay of private fixtures",
+  "status": "PASS"
+}

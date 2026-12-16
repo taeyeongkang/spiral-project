@@ -1,0 +1,16 @@
+{
+  "industry_code": "CS100010",
+  "industry_name_source": "커피-음료",
+  "year": 2025,
+  "total_areas": 1531,
+  "complete_areas": 1511,
+  "pending_areas": 20,
+  "stores_Q1": 22822,
+  "stores_Q4": 22348,
+  "stores_delta_Q4_Q1": -474,
+  "stores_change_pct": -2.08,
+  "openings_Q2_Q4": 2268,
+  "closings_Q2_Q4": 2737,
+  "population_rule": "Q1~Q4 자료가 모두 있는 같은 상권 집합",
+  "activity_period": "Q2~Q4"
+}

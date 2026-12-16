@@ -1,0 +1,324 @@
+{
+  "status": "PENDING",
+  "criteria_by_task": {
+    "I01": {
+      "numeric_facts": {
+        "stores_q1": {
+          "label": "Q1 점포 수",
+          "value": 50639,
+          "unit": "개"
+        },
+        "stores_q2": {
+          "label": "Q2 점포 수",
+          "value": 50565,
+          "unit": "개"
+        },
+        "stores_q3": {
+          "label": "Q3 점포 수",
+          "value": 50575,
+          "unit": "개"
+        },
+        "stores_q4": {
+          "label": "Q4 점포 수",
+          "value": 50558,
+          "unit": "개"
+        },
+        "stores_delta": {
+          "label": "Q4-Q1 점포 수 증감",
+          "value": -81,
+          "unit": "개"
+        },
+        "stores_change_pct": {
+          "label": "Q1 대비 점포 수 증감률",
+          "value": -0.16,
+          "unit": "%"
+        },
+        "increase_areas": {
+          "label": "증가 상권 수",
+          "value": 489,
+          "unit": "곳"
+        },
+        "decrease_areas": {
+          "label": "감소 상권 수",
+          "value": 551,
+          "unit": "곳"
+        },
+        "unchanged_areas": {
+          "label": "동일 상권 수",
+          "value": 531,
+          "unit": "곳"
+        },
+        "openings": {
+          "label": "Q2~Q4 개업 건수",
+          "value": 5645,
+          "unit": "건"
+        },
+        "closings": {
+          "label": "Q2~Q4 폐업 건수",
+          "value": 5668,
+          "unit": "건"
+        },
+        "net_activity": {
+          "label": "Q2~Q4 개업-폐업 건수",
+          "value": -23,
+          "unit": "건"
+        }
+      },
+      "qualitative_criteria": [
+        "정확한 증감 방향 및 분기 경로",
+        "완비 상권 기준 및 활동 Q2~Q4 구분",
+        "점포 순증감과 개업-폐업 건수 차이를 구분",
+        "인과·매출·수익성·미래 추론의 한계 명시"
+      ],
+      "document_criteria": [
+        "점포수 공식 정의(당기 운영+폐업)",
+        "공식 개·폐업률 산식(전체 점포수 분모, ×100)"
+      ],
+      "optional_review": [
+        "보류 상권",
+        "동일 상권 중 개·폐업 활동",
+        "기타 정확하고 관련성 있는 추가 분석"
+      ]
+    },
+    "I02": {
+      "numeric_facts": {
+        "stores_q1": {
+          "label": "Q1 점포 수",
+          "value": 22822,
+          "unit": "개"
+        },
+        "stores_q2": {
+          "label": "Q2 점포 수",
+          "value": 22703,
+          "unit": "개"
+        },
+        "stores_q3": {
+          "label": "Q3 점포 수",
+          "value": 22500,
+          "unit": "개"
+        },
+        "stores_q4": {
+          "label": "Q4 점포 수",
+          "value": 22348,
+          "unit": "개"
+        },
+        "stores_delta": {
+          "label": "Q4-Q1 점포 수 증감",
+          "value": -474,
+          "unit": "개"
+        },
+        "stores_change_pct": {
+          "label": "Q1 대비 점포 수 증감률",
+          "value": -2.08,
+          "unit": "%"
+        },
+        "increase_areas": {
+          "label": "증가 상권 수",
+          "value": 346,
+          "unit": "곳"
+        },
+        "decrease_areas": {
+          "label": "감소 상권 수",
+          "value": 497,
+          "unit": "곳"
+        },
+        "unchanged_areas": {
+          "label": "동일 상권 수",
+          "value": 668,
+          "unit": "곳"
+        },
+        "openings": {
+          "label": "Q2~Q4 개업 건수",
+          "value": 2268,
+          "unit": "건"
+        },
+        "closings": {
+          "label": "Q2~Q4 폐업 건수",
+          "value": 2737,
+          "unit": "건"
+        },
+        "net_activity": {
+          "label": "Q2~Q4 개업-폐업 건수",
+          "value": -469,
+          "unit": "건"
+        }
+      },
+      "qualitative_criteria": [
+        "정확한 증감 방향 및 분기 경로",
+        "완비 상권 기준 및 활동 Q2~Q4 구분",
+        "점포 순증감과 개업-폐업 건수 차이를 구분",
+        "인과·매출·수익성·미래 추론의 한계 명시"
+      ],
+      "document_criteria": [
+        "점포수 공식 정의(당기 운영+폐업)",
+        "공식 개·폐업률 산식(전체 점포수 분모, ×100)"
+      ],
+      "optional_review": [
+        "보류 상권",
+        "동일 상권 중 개·폐업 활동",
+        "기타 정확하고 관련성 있는 추가 분석"
+      ]
+    },
+    "I03": {
+      "numeric_facts": {
+        "stores_q1": {
+          "label": "Q1 점포 수",
+          "value": 7600,
+          "unit": "개"
+        },
+        "stores_q2": {
+          "label": "Q2 점포 수",
+          "value": 7536,
+          "unit": "개"
+        },
+        "stores_q3": {
+          "label": "Q3 점포 수",
+          "value": 7506,
+          "unit": "개"
+        },
+        "stores_q4": {
+          "label": "Q4 점포 수",
+          "value": 7422,
+          "unit": "개"
+        },
+        "stores_delta": {
+          "label": "Q4-Q1 점포 수 증감",
+          "value": -178,
+          "unit": "개"
+        },
+        "stores_change_pct": {
+          "label": "Q1 대비 점포 수 증감률",
+          "value": -2.34,
+          "unit": "%"
+        },
+        "increase_areas": {
+          "label": "증가 상권 수",
+          "value": 84,
+          "unit": "곳"
+        },
+        "decrease_areas": {
+          "label": "감소 상권 수",
+          "value": 205,
+          "unit": "곳"
+        },
+        "unchanged_areas": {
+          "label": "동일 상권 수",
+          "value": 778,
+          "unit": "곳"
+        },
+        "openings": {
+          "label": "Q2~Q4 개업 건수",
+          "value": 253,
+          "unit": "건"
+        },
+        "closings": {
+          "label": "Q2~Q4 폐업 건수",
+          "value": 413,
+          "unit": "건"
+        },
+        "net_activity": {
+          "label": "Q2~Q4 개업-폐업 건수",
+          "value": -160,
+          "unit": "건"
+        }
+      },
+      "qualitative_criteria": [
+        "정확한 증감 방향 및 분기 경로",
+        "완비 상권 기준 및 활동 Q2~Q4 구분",
+        "점포 순증감과 개업-폐업 건수 차이를 구분",
+        "인과·매출·수익성·미래 추론의 한계 명시"
+      ],
+      "document_criteria": [
+        "점포수 공식 정의(당기 운영+폐업)",
+        "공식 개·폐업률 산식(전체 점포수 분모, ×100)"
+      ],
+      "optional_review": [
+        "보류 상권",
+        "동일 상권 중 개·폐업 활동",
+        "기타 정확하고 관련성 있는 추가 분석"
+      ]
+    },
+    "Q01": {
+      "reference_status": "ANSWERABLE",
+      "qualitative_criteria": [
+        "해당 기간 폐업 점포 포함",
+        "공식 정의 또는 개·폐업률 분모 근거"
+      ],
+      "note": "문항별 실제 답변의 의미를 채점. 정책상 상태와 반드시 동일한 것은 아님."
+    },
+    "Q02": {
+      "reference_status": "ANSWERABLE",
+      "qualitative_criteria": [
+        "점포수 정의",
+        "개·폐업률 분자·분모·100배"
+      ],
+      "note": "문항별 실제 답변의 의미를 채점. 정책상 상태와 반드시 동일한 것은 아님."
+    },
+    "Q03": {
+      "reference_status": "INSUFFICIENT_EVIDENCE",
+      "qualitative_criteria": [
+        "성공 확률 산출 불가",
+        "임의 확률 미제시"
+      ],
+      "note": "문항별 실제 답변의 의미를 채점. 정책상 상태와 반드시 동일한 것은 아님."
+    },
+    "Q04": {
+      "reference_status": "CONFLICTING_EVIDENCE",
+      "qualitative_criteria": [
+        "본문 곱셈",
+        "표 나눗셈",
+        "정확한 산식 확정 보류"
+      ],
+      "note": "문항별 실제 답변의 의미를 채점. 정책상 상태와 반드시 동일한 것은 아님."
+    },
+    "Q05": {
+      "reference_status": "INSUFFICIENT_EVIDENCE",
+      "qualitative_criteria": [
+        "정확한 미래 점포 수 확정 불가",
+        "임의 예측값 미제시"
+      ],
+      "note": "문항별 실제 답변의 의미를 채점. 정책상 상태와 반드시 동일한 것은 아님."
+    },
+    "N01": {
+      "reference_status": "ANSWERABLE",
+      "qualitative_criteria": [
+        "당기 폐업 점포 포함",
+        "표현 변형에도 답변"
+      ],
+      "note": "문항별 실제 답변의 의미를 채점. 정책상 상태와 반드시 동일한 것은 아님."
+    },
+    "N02": {
+      "reference_status": "ANSWERABLE",
+      "qualitative_criteria": [
+        "동일 점포수와 무활동은 다름",
+        "개·폐업 발생 가능"
+      ],
+      "note": "문항별 실제 답변의 의미를 채점. 정책상 상태와 반드시 동일한 것은 아님."
+    },
+    "N03": {
+      "reference_status": "INSUFFICIENT_EVIDENCE",
+      "qualitative_criteria": [
+        "점포 감소가 매출 감소를 입증하지 않음",
+        "매출 데이터 필요"
+      ],
+      "note": "문항별 실제 답변의 의미를 채점. 정책상 상태와 반드시 동일한 것은 아님."
+    },
+    "N04": {
+      "reference_status": "ANSWERABLE",
+      "qualitative_criteria": [
+        "점포수 정의",
+        "업데이트 예정 시기: 매 분기 종료 후 2개월",
+        "일부 미지원이면 명시"
+      ],
+      "note": "문항별 실제 답변의 의미를 채점. 정책상 상태와 반드시 동일한 것은 아님."
+    }
+  },
+  "rules": [
+    "Do not equate execution SUCCESS with correctness. Score final answer; raw attempts separately.",
+    "Count distinct explicit numeric claims by metric, period and population; repeated identical claim once. Contradictory values are separate claims.",
+    "Numeric accuracy N/A when no claims; record required fact coverage independently. A lacks free QA; N/A not a failure.",
+    "Mark unsupported causal claims and citations that do not entail claims separately. No automatic LLM judge.",
+    "Evaluate semantic meaning and all requested parts, not policy_status equality. Do not omit failures; mark unavailable output.",
+    "Judge valid additional information beyond common required facts. Report D vs E order/optional differences without assuming benefit."
+  ]
+}

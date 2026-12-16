@@ -1,0 +1,16 @@
+{
+  "executed_at": "2026-11-23T16:55:49.319613+09:00",
+  "industry_code": "CS100010",
+  "checks": {
+    "area_count_balance": true,
+    "complete_rows_per_quarter": true,
+    "source_pivot_totals": true,
+    "store_delta_match": true,
+    "change_counts_match": true,
+    "type_counts_match": true,
+    "area_metadata_consistent": true,
+    "area_metadata_coverage": true,
+    "activity_totals_match": true
+  },
+  "status": "PASS"
+}

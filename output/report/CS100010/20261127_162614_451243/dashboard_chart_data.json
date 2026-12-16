@@ -1,0 +1,197 @@
+{
+  "industry_code": "CS100010",
+  "sha256": "afe3c49336e4c64e3e4066db1bb61034ab7c238916ff473a37d7667fbb4e1d68",
+  "summary": {
+    "industry_code": "CS100010",
+    "industry_name_source": "커피-음료",
+    "year": 2025,
+    "total_areas": 1531,
+    "complete_areas": 1511,
+    "pending_areas": 20,
+    "stores_Q1": 22822,
+    "stores_Q4": 22348,
+    "stores_delta_Q4_Q1": -474,
+    "stores_change_pct": -2.08,
+    "openings_Q2_Q4": 2268,
+    "closings_Q2_Q4": 2737,
+    "population_rule": "Q1~Q4 자료가 모두 있는 같은 상권 집합",
+    "activity_period": "Q2~Q4"
+  },
+  "quarters": [
+    {
+      "quarter": "Q1",
+      "stores": 22822,
+      "openings": 709,
+      "closings": 895
+    },
+    {
+      "quarter": "Q2",
+      "stores": 22703,
+      "openings": 812,
+      "closings": 924
+    },
+    {
+      "quarter": "Q3",
+      "stores": 22500,
+      "openings": 787,
+      "closings": 992
+    },
+    {
+      "quarter": "Q4",
+      "stores": 22348,
+      "openings": 669,
+      "closings": 821
+    }
+  ],
+  "changes": [
+    {
+      "change_type": "증가",
+      "count": 346,
+      "pct": 22.9
+    },
+    {
+      "change_type": "감소",
+      "count": 497,
+      "pct": 32.89
+    },
+    {
+      "change_type": "동일",
+      "count": 668,
+      "pct": 44.21
+    }
+  ],
+  "types": [
+    {
+      "combined_type": "증가 × 개·폐업 모두",
+      "count": 160,
+      "pct": 10.59
+    },
+    {
+      "combined_type": "증가 × 개업만",
+      "count": 185,
+      "pct": 12.24
+    },
+    {
+      "combined_type": "증가 × 폐업만",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "combined_type": "증가 × 활동 없음",
+      "count": 1,
+      "pct": 0.07
+    },
+    {
+      "combined_type": "감소 × 개·폐업 모두",
+      "count": 283,
+      "pct": 18.73
+    },
+    {
+      "combined_type": "감소 × 개업만",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "combined_type": "감소 × 폐업만",
+      "count": 209,
+      "pct": 13.83
+    },
+    {
+      "combined_type": "감소 × 활동 없음",
+      "count": 5,
+      "pct": 0.33
+    },
+    {
+      "combined_type": "동일 × 개·폐업 모두",
+      "count": 205,
+      "pct": 13.57
+    },
+    {
+      "combined_type": "동일 × 개업만",
+      "count": 3,
+      "pct": 0.2
+    },
+    {
+      "combined_type": "동일 × 폐업만",
+      "count": 3,
+      "pct": 0.2
+    },
+    {
+      "combined_type": "동일 × 활동 없음",
+      "count": 457,
+      "pct": 30.24
+    }
+  ],
+  "cases": [
+    {
+      "code": "3120030",
+      "name": "중부경찰서(영화인의거리)",
+      "category": "발달상권",
+      "selection_type": "최대 증가",
+      "values": [
+        41,
+        44,
+        46,
+        50
+      ],
+      "opening": 10,
+      "closing": 1
+    },
+    {
+      "code": "3120055",
+      "name": "군자역",
+      "category": "발달상권",
+      "selection_type": "최대 감소",
+      "values": [
+        58,
+        55,
+        52,
+        43
+      ],
+      "opening": 6,
+      "closing": 21
+    },
+    {
+      "code": "3120072",
+      "name": "성신여대",
+      "category": "발달상권",
+      "selection_type": "동일·활동 존재",
+      "values": [
+        103,
+        103,
+        105,
+        103
+      ],
+      "opening": 14,
+      "closing": 14
+    },
+    {
+      "code": "3110062",
+      "name": "한강로동땡땡거리(은행나무길)",
+      "category": "골목상권",
+      "selection_type": "동일·중간 변동",
+      "values": [
+        42,
+        39,
+        40,
+        42
+      ],
+      "opening": 4,
+      "closing": 4
+    },
+    {
+      "code": "3120025",
+      "name": "롯데백화점(시청광장 지하쇼핑센터)",
+      "category": "발달상권",
+      "selection_type": "4분기 유지·무활동",
+      "values": [
+        21,
+        21,
+        21,
+        21
+      ],
+      "opening": 0,
+      "closing": 0
+    }
+  ]
+}

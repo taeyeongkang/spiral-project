@@ -1,0 +1,16 @@
+{
+  "industry_code": "CS300009",
+  "industry_name_source": "청과상",
+  "year": 2025,
+  "total_areas": 1121,
+  "complete_areas": 1067,
+  "pending_areas": 54,
+  "stores_Q1": 7600,
+  "stores_Q4": 7422,
+  "stores_delta_Q4_Q1": -178,
+  "stores_change_pct": -2.34,
+  "openings_Q2_Q4": 253,
+  "closings_Q2_Q4": 413,
+  "population_rule": "Q1~Q4 자료가 모두 있는 같은 상권 집합",
+  "activity_period": "Q2~Q4"
+}

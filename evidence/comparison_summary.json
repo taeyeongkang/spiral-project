@@ -1,0 +1,54 @@
+{
+  "executed_at": "2026-11-27T18:10:21.701535+09:00",
+  "experiment_version": "1.0",
+  "repeats": 1,
+  "total_rows": 60,
+  "applicable": 51,
+  "success": 48,
+  "failed": 3,
+  "na": 9,
+  "by_arm": {
+    "A": {
+      "SUCCESS": 3,
+      "FAIL": 0,
+      "N/A": 9,
+      "generation_attempts": 0
+    },
+    "B": {
+      "SUCCESS": 12,
+      "FAIL": 0,
+      "N/A": 0,
+      "generation_attempts": 12
+    },
+    "C": {
+      "SUCCESS": 12,
+      "FAIL": 0,
+      "N/A": 0,
+      "generation_attempts": 12
+    },
+    "D": {
+      "SUCCESS": 9,
+      "FAIL": 3,
+      "N/A": 0,
+      "generation_attempts": 18
+    },
+    "E": {
+      "SUCCESS": 12,
+      "FAIL": 0,
+      "N/A": 0,
+      "generation_attempts": 0
+    }
+  },
+  "retrieval_requests_attempted": 12,
+  "retrieval_failures": 0,
+  "generation_attempts": 42,
+  "report_files_unchanged": {
+    "CS100001": true,
+    "CS100010": true,
+    "CS300009": true
+  },
+  "model_identity_mismatches": [],
+  "integrity": "PASS",
+  "semantic_evaluation": "PENDING",
+  "note": "SUCCESS means output produced, not factually correct. Model mismatch requires review."
+}

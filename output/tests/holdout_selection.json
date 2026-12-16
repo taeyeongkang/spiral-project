@@ -1,0 +1,13 @@
+{
+  "selected_at": "2026-11-27T16:32:12.274054+09:00",
+  "seed": "Spiral-2025-Holdout-v1",
+  "input_sha256": "afe3c49336e4c64e3e4066db1bb61034ab7c238916ff473a37d7667fbb4e1d68",
+  "excluded": [
+    "CS100001",
+    "CS100010"
+  ],
+  "candidate_count": 98,
+  "industry_code": "CS300009",
+  "industry_name": "청과상",
+  "selection_key": "03016683b7b14a07ff7384044576ad731758c546bb6416942856ac64648220aa"
+}

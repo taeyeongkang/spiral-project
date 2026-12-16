@@ -1,0 +1,16 @@
+{
+  "industry_code": "CS100001",
+  "industry_name_source": "한식음식점",
+  "year": 2025,
+  "total_areas": 1575,
+  "complete_areas": 1571,
+  "pending_areas": 4,
+  "stores_Q1": 50639,
+  "stores_Q4": 50558,
+  "stores_delta_Q4_Q1": -81,
+  "stores_change_pct": -0.16,
+  "openings_Q2_Q4": 5645,
+  "closings_Q2_Q4": 5668,
+  "population_rule": "Q1~Q4 자료가 모두 있는 같은 상권 집합",
+  "activity_period": "Q2~Q4"
+}

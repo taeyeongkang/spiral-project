@@ -1,0 +1,5 @@
+Python 3.13.5 / Linux
+pandas 2.2.3
+Public tests only; no dependency installation or API call.
+ChromaDB unavailable in this environment.
+Static HTTP: 4/4 returned 200 and byte-identical payloads.

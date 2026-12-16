@@ -1,0 +1,113 @@
+{
+  "executed_at": "2026-11-27T19:03:14.319563+09:00",
+  "expected_suites": 13,
+  "expected_tests": 192,
+  "suites": [
+    {
+      "script": "test_qualify.py",
+      "expected": 3,
+      "passed": 3,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_analysis.py",
+      "expected": 3,
+      "passed": 3,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_classification.py",
+      "expected": 6,
+      "passed": 6,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_selection.py",
+      "expected": 8,
+      "passed": 8,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_narrative.py",
+      "expected": 11,
+      "passed": 11,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_report.py",
+      "expected": 12,
+      "passed": 12,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_dashboard_metrics.py",
+      "expected": 14,
+      "passed": 14,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_dashboard_view.py",
+      "expected": 10,
+      "passed": 10,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "holdout_check.py",
+      "expected": 4,
+      "passed": 4,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_llm_briefing.py",
+      "expected": 42,
+      "passed": 42,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_compare_briefing.py",
+      "expected": 45,
+      "passed": 45,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_final_audit.py",
+      "expected": 13,
+      "passed": 13,
+      "status": "PASS",
+      "returncode": 0
+    },
+    {
+      "script": "test_final_integration.py",
+      "expected": 21,
+      "passed": 21,
+      "status": "PASS",
+      "returncode": 0
+    }
+  ],
+  "original_preserved": true,
+  "workspace_preserved": true,
+  "historical_only": {
+    "rag_index": 11,
+    "retriever": 12,
+    "live_llm": 5
+  },
+  "limitations": [
+    "Frozen 2025 release only; no new API or index tests scheduled.",
+    "Not a network sandbox or independent semantic/visual audit.",
+    "Failed suites receive no certified passes in the combined count."
+  ],
+  "passed_tests": 192,
+  "passed_suites": 13,
+  "status": "PASS"
+}

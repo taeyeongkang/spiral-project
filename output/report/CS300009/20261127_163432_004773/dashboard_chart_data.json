@@ -1,0 +1,197 @@
+{
+  "industry_code": "CS300009",
+  "sha256": "afe3c49336e4c64e3e4066db1bb61034ab7c238916ff473a37d7667fbb4e1d68",
+  "summary": {
+    "industry_code": "CS300009",
+    "industry_name_source": "청과상",
+    "year": 2025,
+    "total_areas": 1121,
+    "complete_areas": 1067,
+    "pending_areas": 54,
+    "stores_Q1": 7600,
+    "stores_Q4": 7422,
+    "stores_delta_Q4_Q1": -178,
+    "stores_change_pct": -2.34,
+    "openings_Q2_Q4": 253,
+    "closings_Q2_Q4": 413,
+    "population_rule": "Q1~Q4 자료가 모두 있는 같은 상권 집합",
+    "activity_period": "Q2~Q4"
+  },
+  "quarters": [
+    {
+      "quarter": "Q1",
+      "stores": 7600,
+      "openings": 74,
+      "closings": 177
+    },
+    {
+      "quarter": "Q2",
+      "stores": 7536,
+      "openings": 85,
+      "closings": 146
+    },
+    {
+      "quarter": "Q3",
+      "stores": 7506,
+      "openings": 109,
+      "closings": 132
+    },
+    {
+      "quarter": "Q4",
+      "stores": 7422,
+      "openings": 59,
+      "closings": 135
+    }
+  ],
+  "changes": [
+    {
+      "change_type": "증가",
+      "count": 84,
+      "pct": 7.87
+    },
+    {
+      "change_type": "감소",
+      "count": 205,
+      "pct": 19.21
+    },
+    {
+      "change_type": "동일",
+      "count": 778,
+      "pct": 72.91
+    }
+  ],
+  "types": [
+    {
+      "combined_type": "증가 × 개·폐업 모두",
+      "count": 14,
+      "pct": 1.31
+    },
+    {
+      "combined_type": "증가 × 개업만",
+      "count": 68,
+      "pct": 6.37
+    },
+    {
+      "combined_type": "증가 × 폐업만",
+      "count": 0,
+      "pct": 0.0
+    },
+    {
+      "combined_type": "증가 × 활동 없음",
+      "count": 2,
+      "pct": 0.19
+    },
+    {
+      "combined_type": "감소 × 개·폐업 모두",
+      "count": 33,
+      "pct": 3.09
+    },
+    {
+      "combined_type": "감소 × 개업만",
+      "count": 1,
+      "pct": 0.09
+    },
+    {
+      "combined_type": "감소 × 폐업만",
+      "count": 166,
+      "pct": 15.56
+    },
+    {
+      "combined_type": "감소 × 활동 없음",
+      "count": 5,
+      "pct": 0.47
+    },
+    {
+      "combined_type": "동일 × 개·폐업 모두",
+      "count": 41,
+      "pct": 3.84
+    },
+    {
+      "combined_type": "동일 × 개업만",
+      "count": 1,
+      "pct": 0.09
+    },
+    {
+      "combined_type": "동일 × 폐업만",
+      "count": 2,
+      "pct": 0.19
+    },
+    {
+      "combined_type": "동일 × 활동 없음",
+      "count": 734,
+      "pct": 68.79
+    }
+  ],
+  "cases": [
+    {
+      "code": "3130092",
+      "name": "청량리농수산물시장",
+      "category": "전통시장",
+      "selection_type": "최대 증가",
+      "values": [
+        115,
+        118,
+        129,
+        130
+      ],
+      "opening": 19,
+      "closing": 4
+    },
+    {
+      "code": "3120231",
+      "name": "가락시장",
+      "category": "발달상권",
+      "selection_type": "최대 감소",
+      "values": [
+        1814,
+        1807,
+        1797,
+        1790
+      ],
+      "opening": 7,
+      "closing": 30
+    },
+    {
+      "code": "3130229",
+      "name": "남구로시장",
+      "category": "전통시장",
+      "selection_type": "동일·활동 존재",
+      "values": [
+        28,
+        28,
+        29,
+        28
+      ],
+      "opening": 4,
+      "closing": 4
+    },
+    {
+      "code": "3130202",
+      "name": "신영시장",
+      "category": "전통시장",
+      "selection_type": "동일·중간 변동",
+      "values": [
+        27,
+        27,
+        28,
+        27
+      ],
+      "opening": 1,
+      "closing": 1
+    },
+    {
+      "code": "3130052",
+      "name": "서울중앙시장(신중앙시장)",
+      "category": "전통시장",
+      "selection_type": "4분기 유지·무활동",
+      "values": [
+        26,
+        26,
+        26,
+        26
+      ],
+      "opening": 0,
+      "closing": 0
+    }
+  ]
+}
